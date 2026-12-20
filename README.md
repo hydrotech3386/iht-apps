@@ -32,6 +32,7 @@ Project Schedule is retired. It was merged into Project Management and is not li
 ## Files
 
 - `index.html` — the launcher
+- `xmas.js` and `xmas.css` — date-limited Christmas theme (21–28 Dec 2026, Malaysia time). It turns itself off after that window. Use `?xmas=1` or `?xmas=0` to preview it.
 - `manifest.json` — home-screen name, colours, and full-screen display
 - `icons/apple-touch-icon.png` — 180×180 iPhone icon
 - `icons/icon-192.png` and `icons/icon-512.png` — manifest icons
